@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">QuickSave</string>
+    <string name="app_tagline">Lightweight authorized video downloader</string>
+
+    <!-- Home Screen -->
+    <string name="home_headline">Save authorized videos</string>
+    <string name="home_subtitle">YouTube, Facebook &amp; Instagram links where downloading is permitted. Nothing is saved or tracked.</string>
+    <string name="url_input_label">Video link</string>
+    <string name="url_input_placeholder">Paste a video URL here</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_download_primary">Check &amp; Download</string>
+    <string name="action_download_selected">Download %1$s</string>
+    <string name="action_checking_source">Checking source…</string>
+    <string name="quality_section_label">Available quality</string>
+    <string name="action_open_downloads">Downloads</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="download_saved_to_folder">Saved to Downloads/QuickSave</string>
+    <string name="download_preparing">Starting download…</string>
+    <string name="downloads_sheet_title">Saved files</string>
+    <string name="downloads_sheet_subtitle">Stored locally in Downloads/QuickSave</string>
+    <string name="downloads_empty">No downloaded videos in Downloads/QuickSave yet.</string>
+    <string name="downloads_delete_title">Delete file?</string>
+    <string name="downloads_delete_message">Remove %1$s from your device?</string>
+    <string name="action_delete">Delete</string>
+    <string name="cd_open_file">Open file</string>
+    <string name="cd_delete_file">Delete file</string>
+    <string name="privacy_note">In-memory only · No history · No account</string>
+    <string name="clipboard_empty_message">Clipboard does not contain text.</string>
+    <string name="share_no_text_message">Shared item did not contain a readable link.</string>
+    <string name="error_empty_url">Paste or share a video link first.</string>
+    <string name="error_invalid_url">Enter a valid YouTube, Facebook, or Instagram video link.</string>
+    <string name="error_unsupported_platform">Unsupported platform (%1$s). Only YouTube, Facebook, and Instagram video links are supported.</string>
+    <string name="cd_clear_url">Clear URL</string>
+    <string name="cd_paste_url">Paste URL from clipboard</string>
+    <string name="cd_downloads">Open downloads</string>
+</resources>

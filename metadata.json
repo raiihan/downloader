@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Cow – Lightweight Android Video Downloader",
+  "description": "Lightweight Kotlin and Jetpack Compose Android video downloader focused on privacy, Material 3 simplicity, and authorized media downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
